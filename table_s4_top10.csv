@@ -1,0 +1,11 @@
+Rank,Target Gene,Candidate Drug,Binding Energy (kcal/mol)
+1,CYP51A1,PF-4708671,-8.29
+2,MYLIP,Sapitinib,-8.14
+3,CROT,Obatoclax_Mesylate,-8.13
+4,LAP3,Sapitinib,-8.11
+5,LAP3,Obatoclax_Mesylate,-8.06
+6,CROT,Luminespib,-7.89
+7,CROT,Sapitinib,-7.84
+8,LAP3,KU-55933,-7.83
+9,LAP3,JQ1,-7.81
+10,CYP51A1,Luminespib,-7.79
